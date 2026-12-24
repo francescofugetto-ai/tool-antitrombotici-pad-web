@@ -446,7 +446,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="foot">
   <p><strong>Fonti.</strong> ESC 2024 sulle arteriopatie periferiche e dell'aorta, Eur Heart J 2024;45:3538–3700: Rec. Table 14 (pp. 3582–3583), Fig. 14
   (p. 3583), Fig. 15 (p. 3584), Rec. Table 22 (p. 3590), 24 (p. 3592), 26 (p. 3594), 28 (p. 3596), 31 (p. 3600), 70 (p. 3652). ACC/AHA 2024 sulla PAD,
-  pp. 22–23; la correzione del 2025 riguarda solo la Fig. 5 (malattia della femorale comune, p. e1353) e non tocca gli antitrombotici. ESC 2024 sulle sindromi coronariche croniche, p. 3466, per la sola protezione gastrica. Schede tecniche:
+  pp. 22–23; la correzione del 2025 riguarda solo la Fig. 5 (malattia della femorale comune, p. e1353) e non tocca gli antitrombotici. ESC 2024 sulle sindromi coronariche croniche, p. 3466, per la sola protezione gastrica. ESC 2022 sulla chirurgia non cardiaca, Eur Heart J 2022;43:3826–3924, Rec. Table 13 (p. 3862), per i soli giorni di sospensione del clopidogrel. Schede tecniche:
   acido acetilsalicilico (AIFA, 03/07/2026), clopidogrel (EMA, 02/07/2025), rivaroxaban 2,5 mg (EMA, 27/07/2026), ticagrelor (EMA, 30/07/2026),
   cilostazolo (AIFA, 23/12/2023).</p>
   <p><strong>Clearance</strong> di Cockcroft-Gault sul peso reale, che decide; con BMI ≥ 30 accanto quella sul peso aggiustato (ideale di Devine + 0,4 ×
@@ -1037,9 +1037,9 @@ function attClo(s, dopo){
   if (s.fegato === "b") a.push("fegato compromesso: esperienza limitata, cautela");
   if (s.oac) a.push("la scheda sconsiglia l'associazione con gli anticoagulanti orali");
   if (s.fans) a.push("FANS o SSRI: più sanguinamento");
-  a.push("sospendere 7 giorni prima di un intervento elettivo");
   if (dopo) a.push("la DAPT dopo una rivascolarizzazione periferica non è fra le indicazioni della scheda");
-  return maiusc(a.join("; ")) + tag("scheda tecnica");
+  /* i giorni: 7 la scheda tecnica (4.4), 5 la ESC 2022 sulla chirurgia non cardiaca; stanno fuori dall'elenco perche' le fonti sono due */
+  return (a.length ? maiusc(a.join("; ")) + tag("scheda tecnica") + ". " : "") + "Se va fermato per un intervento elettivo: <strong>7 giorni</strong> prima per la scheda tecnica, <strong>5</strong> per la ESC 2022 sulla chirurgia non cardiaca " + cor("I", "B") + pg("Rec. Table 13, p. 3862") + "; se e quando fermarlo: Tool Antiaggreganti chirurgia";
 }
 function attRiva(s, x){
   var a = [];
