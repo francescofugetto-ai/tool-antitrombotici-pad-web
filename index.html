@@ -333,6 +333,7 @@ html.js.motore-ko #nomotore{display:block}
     <span class="meta-chip"><strong>Fonte</strong> ESC 2024, Eur Heart J 2024;45:3538–3700 · Rec. Table 14, 22, 24, 26, 28, 31, 70 · Fig. 14 e 15</span>
     <span class="meta-chip"><strong>Dosi e rene</strong> ESC 2024 e schede tecniche AIFA/EMA, per principio attivo</span>
     <span class="meta-chip"><strong>Accanto</strong> ACC/AHA 2024 sulla PAD, con la correzione del 2025</span>
+    <span class="meta-chip"><strong>Prevenzione primaria ed eGFR</strong> ESC 2026 cuore e rene, Rec. Table 11 (p. 28); dialisi, Fig. 19 (p. 68)</span>
   </div>
 </header>
 
@@ -348,7 +349,7 @@ html.js.motore-ko #nomotore{display:block}
     <span class="seg"><label><input type="radio" name="sede" value="pad"><span>Arti inferiori</span></label><label><input type="radio" name="sede" value="car"><span>Carotide interna</span></label><label><input type="radio" name="sede" value="ren"><span>Arteria renale</span></label><label><input type="radio" name="sede" value="alt"><span>Altro</span></label></span></div>
   <div class="row" id="rSint"><span class="fl">Sintomi <small id="sSint"></small></span>
     <span class="seg"><label><input type="radio" name="sint" value="si"><span>Sintomatica</span></label><label><input type="radio" name="sint" value="no"><span>Asintomatica</span></label></span></div>
-  <div class="row" id="rAscvd"><span class="fl">Malattia aterosclerotica clinicamente rilevante altrove <small>coronaropatia, carotide, ictus</small></span>
+  <div class="row" id="rAscvd"><span class="fl"><span id="lAscvd">Malattia aterosclerotica clinicamente rilevante altrove</span> <small id="sAscvd">coronaropatia, carotide, ictus</small></span>
     <span class="seg"><label><input type="radio" name="ascvd" value="si"><span>Sì</span></label><label><input type="radio" name="ascvd" value="no"><span>No</span></label><label><input type="radio" name="ascvd" value="nv"><span>Non valutata</span></label></span></div>
   <div class="row" id="rSten"><span class="fl">Stenosi oltre il 50%</span>
     <span class="seg"><label><input type="radio" name="sten" value="si"><span>Sì</span></label><label><input type="radio" name="sten" value="no"><span>No</span></label></span></div>
@@ -400,7 +401,7 @@ html.js.motore-ko #nomotore{display:block}
     <input type="text" autocomplete="off" id="alt" inputmode="decimal" step="any" placeholder="cm" aria-label="Altezza in centimetri"></div>
   <div class="row"><span class="fl">Creatinina</span><input type="text" autocomplete="off" id="crea" inputmode="decimal" step="any" data-migliaia placeholder="valore" aria-label="Creatinina">
     <span class="seg"><label><input type="radio" name="ucr" value="mg"><span>mg/dL</span></label><label><input type="radio" name="ucr" value="umol"><span>µmol/L</span></label></span></div>
-  <div class="row"><span class="fl">eGFR <small>mL/min/1,73 m²: decide i due rischi</small></span><input type="text" autocomplete="off" id="egfr" inputmode="decimal" step="any" placeholder="eGFR" aria-label="eGFR"></div>
+  <div class="row"><span class="fl">eGFR <small>mL/min/1,73 m²: decide i due rischi e, senza sintomi, la prevenzione primaria</small></span><input type="text" autocomplete="off" id="egfr" inputmode="decimal" step="any" placeholder="eGFR" aria-label="eGFR"></div>
   <div id="outRene"></div>
 </div>
 
@@ -446,7 +447,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="foot">
   <p><strong>Fonti.</strong> ESC 2024 sulle arteriopatie periferiche e dell'aorta, Eur Heart J 2024;45:3538–3700: Rec. Table 14 (pp. 3582–3583), Fig. 14
   (p. 3583), Fig. 15 (p. 3584), Rec. Table 22 (p. 3590), 24 (p. 3592), 26 (p. 3594), 28 (p. 3596), 31 (p. 3600), 70 (p. 3652). ACC/AHA 2024 sulla PAD,
-  pp. 22–23; la correzione del 2025 riguarda solo la Fig. 5 (malattia della femorale comune, p. e1353) e non tocca gli antitrombotici. ESC 2024 sulle sindromi coronariche croniche, p. 3466, per la sola protezione gastrica. ESC 2022 sulla chirurgia non cardiaca, Eur Heart J 2022;43:3826–3924, Rec. Table 13 (p. 3862), per i soli giorni di sospensione del clopidogrel. Schede tecniche:
+  pp. 22–23; la correzione del 2025 riguarda solo la Fig. 5 (malattia della femorale comune, p. e1353) e non tocca gli antitrombotici. ESC 2024 sulle sindromi coronariche croniche, p. 3466, per la sola protezione gastrica. ESC 2022 sulla chirurgia non cardiaca, Eur Heart J 2022;43:3826–3924, Rec. Table 13 (p. 3862), per i soli giorni di sospensione del clopidogrel. 2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease (ESC 2026 cuore e rene), Rec. Table 11 (p. 28), Fig. 19 (p. 68), pp. 14 e 69, per i soli pazienti senza sintomi con eGFR sotto 60 o in dialisi. Schede tecniche:
   acido acetilsalicilico (AIFA, 03/07/2026), clopidogrel (EMA, 02/07/2025), rivaroxaban 2,5 mg (EMA, 27/07/2026), ticagrelor (EMA, 30/07/2026),
   cilostazolo (AIFA, 23/12/2023).</p>
   <p><strong>Clearance</strong> di Cockcroft-Gault sul peso reale, che decide; con BMI ≥ 30 accanto quella sul peso aggiustato (ideale di Devine + 0,4 ×
@@ -468,6 +469,7 @@ var G = {
 var SOGLIE = {
   egfrIsc: 60,                      /* eGFR < 60: alto rischio ischemico, Rec. Table 14 nota c, p. 3583 */
   egfrEmo: 15,                      /* GFR < 15 o dialisi: alto rischio emorragico, nota d, p. 3583 */
+  egfrPrim: 60,                     /* eGFR < 60 senza malattia aterosclerotica sintomatica: antiaggregante di routine non raccomandato, III B1, ESC 2026 cuore e rene, Rec. Table 11, p. 28 */
   asa: 30,                          /* acido acetilsalicilico: «grave insufficienza renale» senza numero, scheda AIFA 4.3: lettura nostra */
   ridotta: 60,                      /* «compromissione» senza numero: lettura nostra */
   riva: 15, rivaCau: 30,            /* rivaroxaban 2,5 mg: < 15 non raccomandato, 15–29 cautela, scheda EMA 4.2 */
@@ -582,7 +584,7 @@ function valida(s0){
   s.riv = s.sede === "pad" && (s.proc === "endo" || s.proc === "byp" || s.proc === "ibr");
   if (!s.riv) { s.ali = null; s.emo = false; }
   if (s.proc !== "byp") s.cond = null;
-  if (!(s.sede === "pad" && s.sint === "no" && !s.riv)) s.ascvd = null;
+  if (!((s.sede === "pad" && s.sint === "no" && !s.riv) || (s.sede === "car" && s.sint === "no" && s.proc === "no"))) s.ascvd = null;
   if (!(s.sede === "car" && s.sint === "no" && s.proc === "no")) s.sten = null;
   if (!(s.sede === "car" && s.sint === "si" && s.proc === "no")) s.evento = null;
   if (s.sede !== "pad") { s.r_amp = s.r_clti = s.r_hf = s.r_dm = s.r_multi = null; }
@@ -763,7 +765,21 @@ function piano(s){
   if (s.tica) return finale(ris("k3", "Prima ticagrelor o prasugrel", "Ticagrelor o prasugrel in corso: comanda il motivo per cui c'è, qui non si propone niente", "Il ticagrelor ha solo indicazioni coronariche" + tag("scheda tecnica") + ": che cosa associare, e fino a quando, lo dicono il Tool DAPT e il Tool Antitrombotici SCA, o chi l'ha prescritto. <strong>Il clopidogrel non si aggiunge</strong>, sono inibitori dello stesso recettore; <strong>il rivaroxaban 2,5 mg mai insieme</strong>" + tag("scheda tecnica") + ". Per la malattia periferica il ticagrelor di routine è " + cor("III","A") + pg("p. 3583") + ": se il motivo coronarico non c'è più, si decide con chi l'ha prescritto con che cosa sostituirlo. Poi togli la spunta e il piano ricompare."));
   if (s.sede === "alt") return finale(ris("kx", "Nessuna riga", "Per questo distretto la ESC 2024 non ha una raccomandazione con classe: decide lo specialista", "Mesenterica acuta trattata: quasi sempre un anticoagulante o un antiaggregante a vita, solo nel testo" + pg("p. 3601") + ". Vertebrale: gli antitrombotici sono ragionevoli se ci sono altri fattori di rischio cardiovascolare, senza prove" + pg("p. 3595") + ". Aorta: scheda dell'aorta di questo capitolo."));
   if (s.riv && s.emo) return finale(ris("kx", "Emostasi non raggiunta", "Prima l'emostasi: quando cominciare lo decide chi ha fatto la procedura", "La scheda del rivaroxaban 2,5 mg lo fa partire solo a emostasi raggiunta. Quando c'è, togli la spunta: il piano ricompare."));
-  if (s.dial) return finale(ris("k3", "Dialisi: decide lo specialista", "In dialisi nessuna dose da qui: decide lo specialista", "La doppia via non si considera: la dialisi è già alto rischio emorragico" + pg("Rec. Table 14, nota d, p. 3583") + " e il rivaroxaban 2,5 mg non è raccomandato sotto 15 mL/min. La scheda dell'acido acetilsalicilico nomina la dialisi fra le indicazioni e controindica la grave insufficienza renale, senza risolvere; quella del clopidogrel non ne parla.", [], ["asa","clo"]));
+  /* dialisi senza sintomi: ESC 2026 cuore e rene, Fig. 19, p. 68, classe III; con i sintomi, o dopo una rivascolarizzazione, resta lo specialista (scelta del medico, 25/12/2026) */
+  if (s.dial && s.sint === "no" && s.proc === "no" && (s.sede === "pad" || s.sede === "car")) {
+    if (!s.ascvd || s.ascvd === "nv") return manca(altraMalattia(s) + ": in dialisi decide quella");
+    if (s.ascvd === "no") return finale(ris("k4", "Nessun antiaggregante", "In dialisi e senza sintomi: l'antiaggregante non è raccomandato",
+      "ESC 2026 su cuore e rene, in dialisi: l'antiaggregante per la prevenzione primaria è fra le cose non raccomandate " + cor("III","") + pg("Fig. 19, p. 68") + ". " +
+      (s.sede === "car" ? "ESC 2024 sulle arteriopatie: nella stenosi senza sintomi oltre il 50% un antiaggregante è da considerare solo se il rischio emorragico è basso " + cor("IIa","C") + pg("Rec. Table 24, p. 3592") + ", e la dialisi è già alto rischio emorragico" + pg("Rec. Table 14, nota d, p. 3583") + ". Una stenosi carotidea senza sintomi qui si legge come prevenzione primaria: è una lettura nostra. "
+        : "ESC 2024 sulle arteriopatie: nella PAD senza sintomi e senza un'altra malattia no " + cor("III","B") + ", con il diabete l'acido acetilsalicilico si può considerare solo senza controindicazioni " + cor("IIb","A") + pg("Rec. Table 14, p. 3583") + ", e la dialisi è già alto rischio emorragico" + pg("nota d, p. 3583") + ". ") +
+      (s.oac ? "L'anticoagulante resta deciso per la sua indicazione. " : "") + "Dopo un ictus ischemico o con una sindrome coronarica cronica è un'altra cosa: lì la stessa figura lo raccomanda " + cor("I","") + ", e decide lo specialista."));
+  }
+  /* un dato che manca non vale «sintomatica» né «mai operato»: in dialisi cambia la risposta, e lo si chiede (ricontrollo del 25/12/2026) */
+  if (s.dial && s.sint !== "si" && (s.sede === "pad" || s.sede === "car")) {
+    if (!s.proc) return manca((s.sede === "car" ? "se la carotide è stata rivascolarizzata" : "se l'arto è mai stato rivascolarizzato") + ": in dialisi cambia la risposta");
+    if (s.proc === "no" && !s.sint) return manca((s.sede === "car" ? "se la stenosi è sintomatica" : "se la PAD è sintomatica") + ": in dialisi cambia la risposta");
+  }
+  if (s.dial) return finale(ris("k3", "Dialisi: decide lo specialista", "In dialisi nessuna dose da qui: decide lo specialista", (s.sede === "ren" ? "La ESC 2026 su cuore e rene in dialisi non raccomanda l'antiaggregante per la prevenzione primaria " + cor("III","") + pg("Fig. 19, p. 68") + "; della stenosi dell'arteria renale, che può essere la causa della dialisi, non parla: perciò decide lo specialista. " : "") + "La doppia via non si considera: la dialisi è già alto rischio emorragico" + pg("Rec. Table 14, nota d, p. 3583") + " e il rivaroxaban 2,5 mg non è raccomandato sotto 15 mL/min. La scheda dell'acido acetilsalicilico nomina la dialisi fra le indicazioni e controindica la grave insufficienza renale, senza risolvere; quella del clopidogrel non ne parla.", [], ["asa","clo"]));
 
   if (s.eta === null) return manca("l'età: lo strumento vale da 18 anni in su");
 
@@ -771,6 +787,11 @@ function piano(s){
   return finale(r);
 }
 
+/* come si chiama l'altra malattia, secondo il distretto */
+function altraMalattia(s){ return s.sede === "car" ? "se c'è un'altra malattia aterosclerotica che dà, o ha dato, sintomi (coronaropatia, arti inferiori, ictus di altra sede)" : "se c'è una malattia aterosclerotica clinicamente rilevante altrove (coronaropatia, carotide, ictus)"; }
+/* la riga della ESC 2026 su cuore e rene, uguale in ogni distretto */
+function riga2026(){ return "ESC 2026 su cuore e rene: nella malattia renale cronica con eGFR sotto 60, senza una malattia aterosclerotica sintomatica, no all'antiaggregante di routine; il rischio di un sanguinamento maggiore può superare il beneficio " + cor("III","B1") + pg("Rec. Table 11, p. 28"); }
+var CRONICA = " «Cronica» vuol dire da almeno 3 mesi", CRONICA2 = ": se l'eGFR è sceso da poco, si ricontrolla.";
 function nessuno(x){
   var r = ris("k3", "Decide lo specialista", "Né acido acetilsalicilico né clopidogrel: decide lo specialista", x.sa.perche + ". Il ticagrelor non è un'alternativa di routine " + cor("III","A") + pg("p. 3583") + ".", [], ["asa","clo"]);
   return r;
@@ -792,11 +813,18 @@ function pad(s, x, manca){
 
   /* asintomatica, mai rivascolarizzata */
   if (!s.riv && s.sint === "no") {
-    if (!s.ascvd || s.ascvd === "nv") return manca("se c'è una malattia aterosclerotica clinicamente rilevante altrove (coronaropatia, carotide, ictus)");
+    if (!s.ascvd || s.ascvd === "nv") return manca(altraMalattia(s));
     if (s.ascvd === "si") return ris("k1", "Decide l'altra malattia", "L'antiaggregante lo dà l'altra malattia aterosclerotica, non la PAD asintomatica", (s.oac ? "L'anticoagulante resta, per la sua indicazione: se aggiungergli un antiaggregante, e per quanto, lo decide l'altra malattia. " : "") + "Coronaropatia: Tool DAPT. Carotide: scegli «Carotide interna» qui sopra. La doppia via vuole una PAD sintomatica o una malattia polivascolare sintomatica in almeno un distretto" + pg("p. 3582 · p. 3652") + ".");
     if (s.oac) return ris("k1", "Anticoagulante e basta", "L'anticoagulante per la sua indicazione; per la sola PAD asintomatica nessun antiaggregante", "Dose e scelta dell'anticoagulante: Tool OAC FA o la sua indicazione. Antiaggregante nella PAD asintomatica senza malattia aterosclerotica rilevante: " + cor("III","B") + pg("p. 3583") + ".", [], ["oac"]);
     if (!s.r_dm || s.r_dm === "nv") return manca("se c'è il diabete (passo 2): cambia la classe");
     if (s.r_dm === "no") return ris("k4", "Nessun antiaggregante", "Nessun antiaggregante: PAD asintomatica senza malattia aterosclerotica clinicamente rilevante", cor("III","B") + pg("Rec. Table 14, p. 3583") + ". Restano i fattori di rischio. Se compaiono sintomi, si ricomincia da qui.");
+    /* Prevenzione primaria ed eGFR: due linee guida ESC, una accanto all'altra. Sotto 60 vale la 2026 su cuore e rene (decisione del medico, 25/12/2026) */
+    if (s.egfr !== null && s.egfr < SOGLIE.egfrPrim) return ris("k4", "Nessun antiaggregante", "Prevenzione primaria non proposta: con eGFR " + nf(s.egfr, [60, 15]) + ", sotto 60, l'antiaggregante di routine non è raccomandato",
+      riga2026() +
+      ". ESC 2024 sulle arteriopatie: con il diabete l'acido acetilsalicilico si può considerare " + cor("IIb","A") + pg("Rec. Table 14, p. 3583") + ", e non guarda l'eGFR. Qui vale la prima: è più recente, parla di questo rene ed è la più prudente." +
+      (e.k === "alto" ? " C'è anche un rischio emorragico alto: " + elenco(e.si) + "." : "") + (x.fa.st === "no" ? " L'acido acetilsalicilico qui è anche controindicato: " + elenco(x.fa.no) + "." : "") +
+      CRONICA + pg("ESC 2026 cuore e rene, p. 14") + CRONICA2 + " Restano i fattori di rischio; se compaiono sintomi, si ricomincia da qui.");
+    if (e.k === "nv" && s.egfr === null) return manca("l'eGFR (passo 4): con il diabete l'acido acetilsalicilico si può considerare solo da 60 in su, sotto 60 non è raccomandato" + (e.nv.length > 1 ? ". E, per il rischio emorragico, " + elenco(e.nv.filter(function(v){ return v !== "eGFR"; })) : ""));
     if (e.k === "nv") return manca("il rischio emorragico (" + elenco(e.nv) + "): con il diabete l'acido acetilsalicilico si può considerare solo senza controindicazioni");
     if (e.k === "alto") return ris("k3", "Non proposto", "Prevenzione primaria non proposta: rischio emorragico alto", "La riga vuole l'assenza di controindicazioni " + cor("IIb","A") + pg("p. 3583") + "; qui c'è: " + elenco(e.si) + ".");
     if (x.fa.st === "no") return ris("k3", "Non proposto", "Prevenzione primaria non proposta: acido acetilsalicilico controindicato", maiusc(elenco(x.fa.no)) + ". La riga è solo per l'acido acetilsalicilico" + pg("p. 3583") + ".", [], ["asa"]);
@@ -939,6 +967,15 @@ function carotide(s, x, manca){
   if (!s.sint) return manca("se la stenosi è sintomatica");
   if (!s.proc) return manca("se la carotide è stata rivascolarizzata");
   if (s.oac) return ris("k3", "Decide lo specialista", "Carotide e un'altra indicazione all'anticoagulante: la ESC 2024 non ha una riga, decide lo specialista", "L'anticoagulante non si sospende da qui; se aggiungere un antiaggregante, e per quanto (di più dopo uno stent), lo decidono insieme neurologo e chi ha fatto la procedura. Dose dell'anticoagulante nella fibrillazione atriale: Tool OAC FA.", [], ["oac"]);
+  /* senza sintomi oltre il 50% ed eGFR < 60: come negli arti vale la ESC 2026 su cuore e rene, con la IIa C della ESC 2024 accanto (scelta del medico, 25/12/2026) */
+  if (s.proc === "no" && s.sint === "no" && s.sten === "si" && s.egfr !== null && s.egfr < SOGLIE.egfrPrim) {
+    if (!s.ascvd || s.ascvd === "nv") return manca(altraMalattia(s) + ": con eGFR " + nf(s.egfr, [60, 15]) + ", sotto 60, decide quella");
+    if (s.ascvd === "si") return ris("k1", "Decide l'altra malattia", "L'antiaggregante lo dà l'altra malattia aterosclerotica, non la stenosi carotidea senza sintomi", "Il no della ESC 2026 su cuore e rene con eGFR sotto 60 vale per chi non ha una malattia aterosclerotica sintomatica " + cor("III","B1") + pg("Rec. Table 11, p. 28") + ". Coronaropatia: Tool DAPT. Arti inferiori: scegli «Arti inferiori» qui sopra. La sola stenosi oltre il 50% per la ESC 2024: " + cor("IIa","C") + pg("Rec. Table 24, p. 3592") + ", se il rischio emorragico è basso.");
+    return ris("k4", "Nessun antiaggregante", "Stenosi senza sintomi, eGFR " + nf(s.egfr, [60, 15]) + ", sotto 60: l'antiaggregante di routine non è raccomandato",
+      riga2026() + ". Una stenosi carotidea senza sintomi qui si legge così: è una lettura nostra. ESC 2024 sulle arteriopatie: oltre il 50%, un antiaggregante è da considerare se il rischio emorragico è basso " + cor("IIa","C") + pg("Rec. Table 24, p. 3592") + ", e non guarda l'eGFR. Qui vale la prima, come negli arti: è più recente, parla di questo rene ed è la più prudente." +
+      (e.k === "alto" ? " C'è anche un rischio emorragico alto: " + elenco(e.si) + "." : "") + (!x.sb.ok ? " E nessuno dei due antiaggreganti si potrebbe dare." : "") +
+      CRONICA + pg("ESC 2026 cuore e rene, p. 14") + CRONICA2 + " Restano i fattori di rischio; se compaiono sintomi, si ricomincia da qui.");
+  }
   if (!x.sb.ok) { r = nessuno(x); r.why = maiusc(x.sb.perche) + ". Con il ticagrelor più sanguinamenti che con il clopidogrel dopo lo stent" + pg("p. 3596") + "."; return r; }
 
   if (s.proc === "cea") {
@@ -957,7 +994,8 @@ function carotide(s, x, manca){
   }
   if (s.sint === "no") {
     if (!s.sten) return manca("se la stenosi supera il 50%");
-    if (s.sten === "no") return ris("kx", "Nessuna riga", "Stenosi asintomatica fino al 50%: la ESC 2024 non ha una riga sull'antiaggregante", "Decide il rischio cardiovascolare complessivo, o un'altra malattia aterosclerotica." + pg("La riga parte da oltre il 50%, p. 3592"));
+    if (s.sten === "no") return ris("kx", "Nessuna riga", "Stenosi asintomatica fino al 50%: la ESC 2024 non ha una riga sull'antiaggregante", "Decide il rischio cardiovascolare complessivo, o un'altra malattia aterosclerotica." + pg("La riga parte da oltre il 50%, p. 3592") + (s.egfr !== null && s.egfr < SOGLIE.egfrPrim ? " Con eGFR " + nf(s.egfr, [60, 15]) + ": " + riga2026() + "." : ""));
+    if (e.k === "nv" && s.egfr === null) return manca("l'eGFR (passo 4): nella stenosi senza sintomi l'antiaggregante è da considerare solo da 60 in su, sotto 60 non è raccomandato" + (e.nv.length > 1 ? ". E, per il rischio emorragico, " + elenco(e.nv.filter(function(v){ return v !== "eGFR"; })) : ""));
     if (e.k === "nv") return manca("il rischio emorragico (" + elenco(e.nv) + "): la riga vuole che sia basso");
     if (e.k === "alto") return ris("k3", "Non proposto", "Antiaggregante non proposto: la riga vuole un rischio emorragico basso", "Qui è alto: " + elenco(e.si) + ". Stenosi asintomatica oltre il 50%, rischio emorragico basso: " + cor("IIa","C") + pg("Rec. Table 24, p. 3592") + ".");
     r = ris("k1", "Un antiaggregante solo", "Stenosi asintomatica oltre il 50%: da considerare un antiaggregante solo, a lungo termine", cor("IIa","C") + pg("Rec. Table 24, p. 3592") + ". Di solito acido acetilsalicilico a basse dosi; la DAPT non aggiunge niente" + pg("p. 3591") + ".", [], x.sb.farm[0] === "asa" ? ["asaBassa","cloCar"] : ["cloCar","asaBassa"]);
@@ -998,6 +1036,9 @@ function renale(s, x, manca){
     r.fasi.push(fase(G.mese + 1, null, "Dopo il 1° mese", op("<b>La DAPT si può chiudere.</b> <b>Acido acetilsalicilico a basse dosi (100 mg/die)</b> " + cor("IIb","C") + pg("p. 3600"))));
     return r;
   }
+  /* eGFR < 60: nessun divieto automatico, perché l'eGFR basso può venire dalla stenosi; le due righe una accanto all'altra (scelta del medico, 25/12/2026) */
+  if (s.egfr !== null && s.egfr < SOGLIE.egfrPrim) return ris("k2", "Decidi tu", "Stenosi dell'arteria renale ed eGFR " + nf(s.egfr, [60, 15]) + ", sotto 60: due linee guida non dicono la stessa cosa, decidi tu",
+    "ESC 2024 sulle arteriopatie: nella stenosi aterosclerotica l'acido acetilsalicilico a basse dosi (100 mg/die) si può considerare " + cor("IIb","C") + pg("Rec. Table 31, p. 3600") + ". " + riga2026() + ". Qui non è un divieto: <strong>l'eGFR basso può venire dalla stenosi stessa</strong>, e la riga del 2026 non parla dell'arteria renale. Pesano il sanguinamento, e se c'è un'altra malattia aterosclerotica con sintomi." + CRONICA + pg("ESC 2026 cuore e rene, p. 14") + CRONICA2 + " La displasia fibromuscolare non è in nessuna delle due righe.", [], ["asaBassa"]);
   r = ris("k2", "Si può considerare", "Stenosi aterosclerotica dell'arteria renale: si può considerare l'acido acetilsalicilico a basse dosi (100 mg/die)", cor("IIb","C") + pg("Rec. Table 31, p. 3600") + ". Solo se la stenosi è aterosclerotica: la displasia fibromuscolare non è in questa riga.", [], ["asaBassa"]);
   return r;
 }
@@ -1141,7 +1182,7 @@ function disAcc(p, s){
   var r = [], h = "", i;
   if (s.sede !== "pad" || s.minore || !s.proc || (!s.riv && !s.sint)) return "";
   if (!s.riv && s.sint === "no") {
-    r.push(["PAD asintomatica: un antiaggregante è ragionevole", "COR 2a, LOE C-EO", "La ESC lo sconsiglia (III B) senza un'altra malattia aterosclerotica, e lo lascia considerare con il diabete (IIb A)"]);
+    r.push(["PAD asintomatica: un antiaggregante è ragionevole", "COR 2a, LOE C-EO", "La ESC lo sconsiglia (III B) senza un'altra malattia aterosclerotica, e lo lascia considerare con il diabete (IIb A); con eGFR sotto 60 la ESC 2026 su cuore e rene non lo raccomanda di routine (III B1)"]);
   } else if (!s.riv) {
     r.push(["Doppia via in tutta la PAD sintomatica", "COR 1, LOE A", "La ESC la dà solo nell'alto rischio ischemico e con rischio emorragico non alto, IIa A; la loro riga non lo distingue"]);
     r.push(["DAPT senza una rivascolarizzazione recente (6 mesi): beneficio incerto", "COR 2b, LOE B-R", "La ESC dice III A alla DAPT a lungo termine"]);
@@ -1194,7 +1235,9 @@ function disegna(){
   el("sSint").innerHTML = isPad ? "claudicatio, dolore a riposo, lesioni; anche prima della rivascolarizzazione" : isCar ? "TIA, ictus o cecità transitoria da quel lato" : "";
   mostra("rProcP", isPad); mostra("rProcC", isCar); mostra("rProcR", isRen);
   mostra("rAli", s.riv); mostra("rCond", s.proc === "byp");
-  mostra("rAscvd", isPad && s.sint === "no" && !s.riv);
+  mostra("rAscvd", (isPad && s.sint === "no" && !s.riv) || (isCar && s.sint === "no" && s.proc === "no"));
+  el("lAscvd").innerHTML = isCar ? "Un'altra malattia aterosclerotica che dà, o ha dato, sintomi" : "Malattia aterosclerotica clinicamente rilevante altrove";
+  el("sAscvd").innerHTML = isCar ? "coronaropatia, arti inferiori, ictus di altra sede; serve con eGFR sotto 60 o in dialisi" : "coronaropatia, carotide, ictus";
   mostra("rSten", isCar && s.sint === "no" && s.proc === "no");
   mostra("rEv", isCar && s.sint === "si" && s.proc === "no");
   mostra("rData", s.vuoleData);
